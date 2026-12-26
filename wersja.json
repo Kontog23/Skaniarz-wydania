@@ -1,11 +1,11 @@
 {
-  "code": 9,
-  "name": "2.0",
-  "notes": "- Serwer firmowy: wspólna historia na wszystkich telefonach i na stronie WWW, Ustawienia > Serwer firmowy\n- Synchronizacja w tle, także po pracy bez sieci. Przy różnicach wygrywa nowsza zmiana danego pola\n- Aktualizacje aplikacji i bazy z serwera firmowego, a poza siecią firmową z GitHuba\n- Kopia zapasowa pamięta czas zmiany każdego pola\n",
-  "apk": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/v2.0/Skaniarz.apk",
-  "sha256": "29d8bfc6e616a114c5225962caa3528b4a1f7470de12b1911fc67df5cb4ed94d",
+  "code": 10,
+  "name": "2.0.1",
+  "notes": "- Pobieranie aktualizacji wznawia się po zerwaniu połączenia, a plik jest mniejszy\n- Serwer firmowy: wspólna historia na wszystkich telefonach i na stronie WWW, Ustawienia > Serwer firmowy\n- Synchronizacja w tle, także po pracy bez sieci. Przy różnicach wygrywa nowsza zmiana danego pola\n- Aktualizacje aplikacji i bazy z serwera firmowego, a poza siecią firmową z GitHuba\n- Kopia zapasowa pamięta czas zmiany każdego pola\n",
+  "apk": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/v2.0.1/Skaniarz.apk",
+  "sha256": "7d032a2010dce3b90082d14ee2e8a32de88580533a38d4a558eb5979f790b81f",
   "rules": 1,
-  "server": "2.0",
-  "serverUrl": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/serwer-2.0/skaniarz-serwer.tar.gz",
-  "serverSha256": "1663834e7d889897f0514abe67cef45bfaa01d352559b00af409429d55219c3a"
+  "server": "2.1",
+  "serverUrl": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/serwer-2.1/skaniarz-serwer.tar.gz",
+  "serverSha256": "2dd8f515d12f5e8067447e5273d1de6c751d485bec90992571a353c092b19aa5"
 }
