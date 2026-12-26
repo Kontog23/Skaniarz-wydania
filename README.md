@@ -1,0 +1,2 @@
+# Skaniarz-wydania
+Aktualizacje metryk 
