@@ -1,8 +1,11 @@
 {
-  "code": 8,
-  "name": "1.7",
-  "notes": "- Akcesoria i części Lenovo, Dell, HP, Logitech, Epson, Brother i inne: rozpoznawanie numerów i automatyczne szukanie strony\n- Dane tylko ze strony z dokładnie tym samym numerem\n- Gwarancja baterii i zasilacza, przypisywanie części do sprzętu\n- Aktualizacje aplikacji i bazy rozpoznawania\n- Odświeżanie danych po 30 dniach i całej historii naraz",
-  "apk": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/v1.7/Skaniarz.apk",
-  "sha256": "7ed972f0804c69709eef145eb66eff30aa45732e921ffc4c4b1a4672a6ad5cae",
-  "rules": 1
+  "code": 9,
+  "name": "2.0",
+  "notes": "- Serwer firmowy: wspólna historia na wszystkich telefonach i na stronie WWW, Ustawienia > Serwer firmowy\n- Synchronizacja w tle, także po pracy bez sieci. Przy różnicach wygrywa nowsza zmiana danego pola\n- Aktualizacje aplikacji i bazy z serwera firmowego, a poza siecią firmową z GitHuba\n- Kopia zapasowa pamięta czas zmiany każdego pola\n",
+  "apk": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/v2.0/Skaniarz.apk",
+  "sha256": "29d8bfc6e616a114c5225962caa3528b4a1f7470de12b1911fc67df5cb4ed94d",
+  "rules": 1,
+  "server": "2.0",
+  "serverUrl": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/serwer-2.0/skaniarz-serwer.tar.gz",
+  "serverSha256": "1663834e7d889897f0514abe67cef45bfaa01d352559b00af409429d55219c3a"
 }
