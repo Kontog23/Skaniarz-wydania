@@ -1,0 +1,8 @@
+{
+  "code": 8,
+  "name": "1.7",
+  "notes": "- Akcesoria i części Lenovo, Dell, HP, Logitech, Epson, Brother i inne: rozpoznawanie numerów i automatyczne szukanie strony\n- Dane tylko ze strony z dokładnie tym samym numerem\n- Gwarancja baterii i zasilacza, przypisywanie części do sprzętu\n- Aktualizacje aplikacji i bazy rozpoznawania\n- Odświeżanie danych po 30 dniach i całej historii naraz",
+  "apk": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/v1.7/Skaniarz.apk",
+  "sha256": "7ed972f0804c69709eef145eb66eff30aa45732e921ffc4c4b1a4672a6ad5cae",
+  "rules": 1
+}
