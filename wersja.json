@@ -1,11 +1,11 @@
 {
-  "code": 11,
-  "name": "2.2",
-  "notes": "- Klient, rodzaj i własne etykiety sprzętu, grupowanie i filtrowanie według nich\n- Ikony zależne od rodzaju sprzętu\n- Nowe oznaczanie kodów w skanerze: ramka podąża za kodem i pokazuje odczytany numer\n- Neutralny motyw jasny i ciemny, pozostałe motywy stonowane\n- Klucze API producentów pobierane automatycznie z serwera firmowego\n- Szybsza lista sprzętu i rzadsze odświeżanie ekranu przy synchronizacji\n- Ujednolicone teksty\n",
-  "apk": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/v2.2/Skaniarz.apk",
-  "sha256": "bbfff85773b75755f3d0cb97263d7bd8609f4fd533c09cf89786ff24d177b9b7",
-  "rules": 1,
-  "server": "2.2",
-  "serverUrl": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/serwer-2.2/skaniarz-serwer.tar.gz",
-  "serverSha256": "588d2843191d2a027c5d1065e5ba4d628fce96a33222eaab416e8935ca5fa0b2"
+  "code": 12,
+  "name": "3.0.0",
+  "notes": "- Nowy wygląd aplikacji i strony\n- Statusy, kolory i zakładki\n- Widok tablicy na stronie\n- Wybór sprzętu do synchronizacji\n- Skanowanie seryjne dla jednego klienta\n- Usunięto AI\n",
+  "apk": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/v3.0.0/Skaniarz.apk",
+  "sha256": "c19269d3e59aa37b7f81dd6e7cef8e52961fe64b99bf41e979c314cd92a6453b",
+  "rules": 2,
+  "server": "3.0.0",
+  "serverUrl": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/serwer-3.0.0/skaniarz-serwer.tar.gz",
+  "serverSha256": "1c2c9c2f9b21c1d02f6e9c214d78af14509c1710ce62eea417586e863e9af53a"
 }

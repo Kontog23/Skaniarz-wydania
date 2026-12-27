@@ -1,12 +1,12 @@
 {
  "format": 1,
- "version": 1,
- "date": "2026-12-26",
+ "version": 2,
+ "date": "2026-12-27",
  "vendors": [
-  ["Lenovo", "lenovo.com", "LENOVO", "THINKPAD", "THINKCENTRE", "THINKSTATION", "THINKSYSTEM", "IDEAPAD"],
-  ["Dell", "dell.com", "DELL", "POWEREDGE", "LATITUDE", "OPTIPLEX", "PRECISION", "VOSTRO", "INSPIRON"],
+  ["Lenovo", "lenovo.com", "LENOVO", "THINKPAD", "THINKCENTRE", "THINKSTATION", "THINKSYSTEM", "IDEAPAD", "THINKBOOK", "LEGION", "LOQ"],
+  ["Dell", "dell.com", "DELL", "POWEREDGE", "LATITUDE", "OPTIPLEX", "PRECISION", "VOSTRO", "INSPIRON", "XPS", "ALIENWARE"],
   ["HPE", "hpe.com", "HPE", "PROLIANT"],
-  ["HP", "hp.com", "HP", "ELITEBOOK", "PROBOOK", "ZBOOK", "ELITEDESK", "PRODESK", "LASERJET"],
+  ["HP", "hp.com", "HP", "ELITEBOOK", "PROBOOK", "ZBOOK", "ELITEDESK", "PRODESK", "LASERJET", "OMNIBOOK", "OMNIDESK"],
   ["HPE Aruba", "arubanetworks.com", "ARUBA"],
   ["Fujitsu", "fujitsu.com", "FUJITSU", "LIFEBOOK", "ESPRIMO", "PRIMERGY", "CELSIUS"],
   ["Acer", "acer.com", "ACER", "TRAVELMATE", "ASPIRE", "VERITON", "PREDATOR"],
@@ -30,7 +30,8 @@
   ["D-Link", "dlink.com", "D-LINK", "DLINK"],
   ["Zyxel", "zyxel.com", "ZYXEL"],
   ["Seagate", "seagate.com", "SEAGATE", "IRONWOLF", "BARRACUDA", "EXOS"],
-  ["WD", "westerndigital.com", "WESTERN DIGITAL", "WD", "HGST", "SANDISK"],
+  ["WD", "westerndigital.com", "WESTERN DIGITAL", "WD", "HGST"],
+  ["SanDisk", "sandisk.com", "SANDISK"],
   ["Toshiba / Dynabook", "dynabook.com", "TOSHIBA", "DYNABOOK", "SATELLITE", "TECRA", "PORTEGE", "QOSMIO"],
   ["Toshiba / Kioxia", "toshiba-storage.com", "KIOXIA"],
   ["Samsung", "samsung.com", "SAMSUNG"],
@@ -90,7 +91,7 @@
  ],
  "makers": [
   ["LogiLink", "Adapter USB", "UA0\\d{3}[A-Z]?"],
-  ["Dell", "Stacja dokująca", "WD(?:15|19|22|25)(?:DCS|DC|TBS|TB\\d?|S)?"],
+  ["Dell", "Stacja dokująca", "(?:WD(?:15|19|22|25)|SD25)(?:DCS|DC|TBS|TB\\d?|S|Z)?|UD22"],
   ["Dell", "Akcesorium lub konfiguracja", "\\d{3}-[A-Z]{4}"],
   ["Lenovo", "Akcesorium", "G[XY]\\w\\d[A-Z]\\d{5}|4X\\d{2}[A-Z]\\d{5}"],
   ["Lenovo", "Część serwerowa", "4X[A-Z]\\d[A-Z]\\d{5}"],
@@ -162,7 +163,7 @@
   ["Broadcom / LSI", "Kontroler", "(?:9[2-5]\\d{2}-\\d+[ie]\\w*|LSI\\d{5}|05-\\d{5}-\\d{2})"]
  ],
  "weakMakers": [
-  ["Lenovo", "Komputer", "(?:1[0-3]|2[01]|30|8[1-3]|90)[A-Z][A-Z0-9]{5}[A-Z]{2}"],
+  ["Lenovo", "Komputer", "(?:1[0-3]|2[0-2]|30|8[1-3]|90)[A-Z][A-Z0-9]{5}[A-Z]{2}"],
   ["HP", "Akcesorium", "(?=\\w*\\d)[A-Z0-9]{5}AA"]
  ],
  "labelModels": {"LogiLink": "[A-Z]{2}\\d{4}[A-Z]?", "Logitech": "[A-Z]-?[A-Z]{1,2}\\d{4,5}|\\d{3}-\\d{6}", "Delock": "\\d{5}", "i-tec": "[A-Z0-9]{8,20}", "Unitek": "[YSPVD]-?\\d{3,4}[A-Z]{0,2}|[A-Z]\\d{4}[A-Z]?", "Ugreen": "[A-Z]{2}\\d{3}|\\d{5}", "Epson": "[A-Z]\\d{3}[A-Z]", "Zebra": "Z[A-Z]\\d{3,5}\\S*|[DL]S\\d{4}\\S*|GK\\d{3}\\w"},
@@ -189,7 +190,7 @@
   {"vendor": "WD", "category": "Dysk", "text": "Dysk OEM wyjęty z markowego komputera ma gwarancję producenta tego komputera, nie WD."}
  ],
  "examples": [
-  ["GX21J75547", "Lenovo"],
+  ["22AL0010PB", "Lenovo"], ["SD25TB4", "Dell"], ["WD25Z", "Dell"], ["GX21J75547", "Lenovo"],
   ["4X21L54610", "Lenovo"],
   ["40AY0090EU", "Lenovo"],
   ["63B8MAT6EU", "Lenovo"],
