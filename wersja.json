@@ -5,7 +5,7 @@
   "apk": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/v3.0.0/Skaniarz.apk",
   "sha256": "c19269d3e59aa37b7f81dd6e7cef8e52961fe64b99bf41e979c314cd92a6453b",
   "rules": 2,
-  "server": "3.0.0",
-  "serverUrl": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/serwer-3.0.0/skaniarz-serwer.tar.gz",
-  "serverSha256": "1c2c9c2f9b21c1d02f6e9c214d78af14509c1710ce62eea417586e863e9af53a"
+  "server": "3.0.1",
+  "serverUrl": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/serwer-3.0.1/skaniarz-serwer.tar.gz",
+  "serverSha256": "3316d581d026ce342373f6a1dbed69fd33fc45a1eb7eeed2d51c6e5cfcb48c0b"
 }
