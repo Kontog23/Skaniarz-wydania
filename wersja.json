@@ -1,11 +1,11 @@
 {
-  "code": 12,
-  "name": "3.0.0",
-  "notes": "- Nowy wygląd aplikacji i strony\n- Statusy, kolory i zakładki\n- Widok tablicy na stronie\n- Wybór sprzętu do synchronizacji\n- Skanowanie seryjne dla jednego klienta\n- Usunięto AI\n",
-  "apk": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/v3.0.0/Skaniarz.apk",
-  "sha256": "c19269d3e59aa37b7f81dd6e7cef8e52961fe64b99bf41e979c314cd92a6453b",
+  "code": 13,
+  "name": "3.1.0",
+  "notes": "- Logowanie kontem Microsoft\n- Kosz w aplikacji, przywracanie i trwałe usuwanie\n- Odczyt tekstu z etykiety do SN, PN, nazwy lub opisu\n- Dell: nazwa modelu i pełna konfiguracja z opisami\n- Lenovo: nazwa modelu ze strony gwarancji, bez cen i danych handlowych ze sklepów\n- Wyszukiwanie producenta przy wpisywaniu ręcznym\n- Serwer: lista telefonów, pobieranie aplikacji ze strony\n",
+  "apk": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/v3.1.0/Skaniarz.apk",
+  "sha256": "b12286c732c5f6800bca1aa79239eb0f8dbd57b20b62f556f2a42d4230b914f0",
   "rules": 2,
-  "server": "3.0.1",
-  "serverUrl": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/serwer-3.0.1/skaniarz-serwer.tar.gz",
-  "serverSha256": "3316d581d026ce342373f6a1dbed69fd33fc45a1eb7eeed2d51c6e5cfcb48c0b"
+  "server": "3.1.0",
+  "serverUrl": "https://github.com/Kontog23/Skaniarz-wydania/releases/download/serwer-3.1.0/skaniarz-serwer.tar.gz",
+  "serverSha256": "80c5c78551062bac26749e23220a864274b0a53ddb639970baea69b35799dfa3"
 }
